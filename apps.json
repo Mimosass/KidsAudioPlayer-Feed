@@ -2,23 +2,29 @@
   "name": "KidsAudioPlayer",
   "subtitle": "儿童读物播放器",
   "description": "macOS/iOS 儿童音频播放器：儿歌/故事/有声书，支持 NAS SMB/NFS 媒体库、按需缓存、iCloud 进度同步。",
-  "tintColor": "#F97316",
+  "tintColor": "#007AFF",
   "apps": [
     {
       "name": "儿童读物播放器",
       "bundleIdentifier": "com.kidsaudioplayer.app",
       "developerName": "Mimosass",
-      "version": "1.0.71",
-      "versionDate": "2026-12-30T12:14:50Z",
-      "downloadURL": "https://github.com/Mimosass/KidsAudioPlayer-Feed/releases/download/beta71/KidsAudioPlayer-iOS-beta71.ipa",
+      "version": "1.0.72",
+      "versionDate": "2026-12-30T12:59:53Z",
+      "downloadURL": "https://github.com/Mimosass/KidsAudioPlayer-Feed/releases/download/beta72/KidsAudioPlayer-iOS-beta72.ipa",
       "localizedDescription": "儿童读物播放器（iOS 未签名版，需 AltStore/SideStore 重签名安装）。支持 NAS SMB 媒体库、按需缓存播放、iCloud 进度同步。",
-      "size": 4552096,
+      "size": 4550853,
       "versions": [
         {
           "version": "1.0.70",
           "date": "2026-12-30T19:00:00Z",
           "downloadURL": "https://github.com/Mimosass/KidsAudioPlayer/releases/download/beta70/KidsAudioPlayer-iOS-beta70.ipa",
           "size": 4539019
+        },
+        {
+          "version": "1.0.71",
+          "date": "2026-12-30T12:14:50Z",
+          "downloadURL": "https://github.com/Mimosass/KidsAudioPlayer/releases/download/beta71/KidsAudioPlayer-iOS-beta71.ipa",
+          "size": 4552096
         }
       ]
     }
