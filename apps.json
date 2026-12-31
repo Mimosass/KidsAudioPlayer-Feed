@@ -8,11 +8,11 @@
       "name": "儿童读物播放器",
       "bundleIdentifier": "com.kidsaudioplayer.app",
       "developerName": "Mimosass",
-      "version": "1.0.76",
-      "versionDate": "2026-12-31T05:26:34Z",
-      "downloadURL": "https://github.com/Mimosass/KidsAudioPlayer-Feed/releases/download/beta76/KidsAudioPlayer-iOS-beta76.ipa",
+      "version": "1.0.77",
+      "versionDate": "2026-12-31T06:28:40Z",
+      "downloadURL": "https://github.com/Mimosass/KidsAudioPlayer-Feed/releases/download/beta77/KidsAudioPlayer-iOS-beta77.ipa",
       "localizedDescription": "儿童读物播放器（iOS 未签名版，需 AltStore/SideStore 重签名安装）。支持 NAS SMB 媒体库、按需缓存播放、iCloud 进度同步。",
-      "size": 4526709,
+      "size": 4520899,
       "versions": []
     }
   ]
